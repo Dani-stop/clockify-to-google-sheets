@@ -46,7 +46,7 @@ A sheet called `Hours`:
 - **Free-plan workspaces**: long ranges are split into windows that Clockify accepts;
 - totals per project and per person, a daily refresh, and a panel instead of code.
 
-Importing your own hours by hand stays free. The daily refresh, the whole-workspace import and ranges longer than 31 days are Pro (€19/month), with a 14-day trial that starts on your first import. This script stays free and MIT-licensed either way.
+Importing your own hours by hand stays free. The daily refresh and ranges longer than 31 days are Pro (€19/month). The whole-workspace import is Team (€49/month flat, not per person). A 14-day trial of everything starts with your first import. This script stays free and MIT-licensed either way.
 
 A longer write-up of every API detail above: [Pull Clockify time entries into Google Sheets with the API](https://hoursync.quolby.com/clockify-api-time-entries-google-sheets?utm_source=github&utm_medium=referral&utm_campaign=clockify-apps-script).
 
